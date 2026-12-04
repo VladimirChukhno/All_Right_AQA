@@ -1,0 +1,11 @@
+{
+  "printWidth": 120,
+  "singleQuote": false,
+  "trailingComma": "all",
+  "overrides": [
+    {
+      "files": "tests/**/*.spec.ts",
+      "options": { "printWidth": 320 }
+    }
+  ]
+}
